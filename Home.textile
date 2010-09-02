@@ -6,11 +6,11 @@ h2. Lista
 
 * Listan skall kunna nås via internat och kunna laddas ner för att systemet skall fungera även utan internet.
 * Ur listan skall kunna utläsas:
-* Hur vida personen är medlem i LinTek
-* När kortet registrerades första gången (för att kunna särskilja nya studenter)
-* Personnummer
-* Om personen har registrerat biljett/biljetter till ett specifikt arrangemang
-* Om personen är anmäld till ex. föreläsning vis portalen
+** Hur vida personen är medlem i LinTek
+** När kortet registrerades första gången (för att kunna särskilja nya studenter)
+** Personnummer
+** Om personen har registrerat biljett/biljetter till ett specifikt arrangemang
+** Om personen är anmäld till ex. föreläsning vis portalen
 * Hur ska man lägga in saker i listan
 * Informationen om personen och registrering kommer från Sture eller Ladok
 * Biljetter skall kunna registreras genom att skanna LiU-kortet eller skriva in personnumret.
