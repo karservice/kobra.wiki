@@ -1,1 +1,34 @@
-Welcome to the LinTicket wiki!
+h1. Kravspecifikation
+
+LiU kortet ska kunna avläsas både via chip och om sådant inte finns via streckkod
+
+h2. Lista
+
+* Listan skall kunna nås via internat och kunna laddas ner för att systemet skall fungera även utan internet.
+* Ur listan skall kunna utläsas:
+* Hur vida personen är medlem i LinTek
+* När kortet registrerades första gången (för att kunna särskilja nya studenter)
+* Personnummer
+* Om personen har registrerat biljett/biljetter till ett specifikt arrangemang
+* Om personen är anmäld till ex. föreläsning vis portalen
+* Hur ska man lägga in saker i listan
+* Informationen om personen och registrering kommer från Sture eller Ladok
+* Biljetter skall kunna registreras genom att skanna LiU-kortet eller skriva in personnumret.
+* Registrera deltagande på t.ex. 
+
+h2. Portalen
+
+* Portalen skall kunna nås via Internet 
+* Man skall kunna överföra biljetter från sig själv till andra studenter
+* Registrera sig på t.ex. seminarier
+
+h2. Övrigt
+
+* Övriga ämnen som skulle göra systemet bättre
+* Statestik
+* Hur många kom till festen
+* När anlände folk
+
+h2. Framtida idéer
+
+* Betala biljetter via LiU-kort
