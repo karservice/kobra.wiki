@@ -14,6 +14,9 @@ h2. Lista
 * Hur ska man lägga in saker i listan
 * Informationen om personen och registrering kommer från Sture eller Ladok
 * Biljetter skall kunna registreras genom att skanna LiU-kortet eller skriva in personnumret.
+** Vid registrering ska olika rabatter beräknas
+** Ex: 10:- rabatt för alla kårmedlemmar
+** Ex: 20% rabatt för 10% första biljetterna
 * Registrera deltagande på t.ex. 
 
 h2. Portalen
