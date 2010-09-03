@@ -25,7 +25,7 @@ h2. Portalen
 h2. Övrigt
 
 * Övriga ämnen som skulle göra systemet bättre
-* Statestik
+* Statistik
 * Hur många kom till festen
 * När anlände folk
 
