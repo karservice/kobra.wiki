@@ -1,0 +1,10 @@
+Krav:
+
+* Server
+* Klientdatorer (Fit-PC, EEE-PC?)
+* MIFARE-läsare, hur många behövs?
+
+Kan vara bra att ha:
+
+* TP-splitters till kårhusen
+* Streckkodsläsare
