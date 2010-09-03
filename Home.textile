@@ -1,3 +1,7 @@
+h1. Tidsplan
+
+* 13 Sep  - Biljettsläpp Draget, beräkning av rabatter för 10% första och kårmedlemskap måste fungera
+
 h1. Kravspecifikation
 
 LiU kortet ska kunna avläsas både via chip och om sådant inte finns via streckkod
