@@ -1,0 +1,13 @@
+LiU-kortet har "Infineon Mifare SLE 66R35-chip":http://www.usmartcards.com/images/pdfs/pdf-134.pdf i sig, vilka fungerar ungefär som standard MIFARE 1K-chip.
+
+h2. Hämta serienummer
+
+ För att få tag på serienumret/ATS, även kallat @RFID_NUMMER@ i LADOK och @rfid_number@ i Linticket, skickar man en förfrågan till MiFARE-chipet. 
+Förfrågningen Get Data (se "API":http://www.acs.com.hk/drivers/eng/API_ACR122U_v1.4.pdf) sker genom att skicka @FF CA 00 00 00@
+
+* Sending: @FF CA 00 00 00@
+* Received @05 0C A0 9C 90 00@
+
+Svaret innehåller UID och 2 byte statuskod, för att konvertera svaret till ett decimalt tal tas sista två bytes bort, och reverserar värdena innan en hex -> dec-konvertering sker.
+
+* @05 0C A0 9C 90 00@ -> @05 0C A0 9C@ -> @9C A0 0C 05@ -> @2627734533@
