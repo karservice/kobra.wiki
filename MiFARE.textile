@@ -18,7 +18,7 @@ Förfrågningen Get Data (se "API":http://www.acs.com.hk/drivers/eng/API_ACR122U
 * Sending: @FF CA 00 00 00@
 * Received @05 0C A0 9C 90 00@
 
-Svaret innehåller UID och 2 byte statuskod, för att konvertera svaret till ett decimalt tal tas sista två bytes bort, och reverserar värdena innan en hex -> dec-konvertering sker.
+Svaret innehåller 4 byte UID och 2 byte statuskod, för att konvertera svaret till ett decimalt tal tas sista två bytes bort, och reverserar värdena innan en hex -> dec-konvertering sker.
 
 * @05 0C A0 9C 90 00@ -> @05 0C A0 9C@ -> @9C A0 0C 05@ -> @2627734533@
 
