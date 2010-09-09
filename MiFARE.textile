@@ -8,7 +8,7 @@ h3. Linux hack
 
 Om man har scriptor kan man köra följande för att läsa ut serienummer
 
-@echo "FF CA 00 00 00" | scriptor | grep '<' | awk {'print "ibase=16;" $5 $4 $3 $2'} | bc@
+@echo "FF CA 00 00 00" | scriptor 2>/dev/null | awk '/</ {print "ibase=16;" $5 $4 $3 $2}' | bc@
 
 h2. Hämta serienummer
 
