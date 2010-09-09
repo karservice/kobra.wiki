@@ -2,7 +2,7 @@ LiU-kortet har "Infineon Mifare SLE 66R35-chip":http://www.usmartcards.com/image
 
 h2. Mjukvara
 
-För ACR122U finns mjukvara till Windows, Linux och OS X. Drivrutiner finns att ladda ner här: http://www.acs.com.hk/index.php?pid=drivers&id=ACR122U
+För ACR122U finns mjukvara till Windows, Linux och OS X. Drivrutiner finns att ladda ner hos "ACS":http://www.acs.com.hk/index.php?pid=drivers&id=ACR122U
 
 h3. Linux hack
 
