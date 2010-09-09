@@ -1,8 +1,12 @@
 LiU-kortet har "Infineon Mifare SLE 66R35-chip":http://www.usmartcards.com/images/pdfs/pdf-134.pdf i sig, vilka fungerar ungefär som standard MIFARE 1K-chip.
 
+h2. Mjukvara
+
+För ACR122U finns mjukvara till Windows, Linux och OS X. Drivrutiner finns att ladda ner här: http://www.acs.com.hk/index.php?pid=drivers&id=ACR122U
+
 h2. Hämta serienummer
 
- För att få tag på serienumret/ATS, även kallat @RFID_NUMMER@ i LADOK och @rfid_number@ i Linticket, skickar man en förfrågan till MiFARE-chipet. 
+För att få tag på serienumret/ATS, även kallat @RFID_NUMMER@ i LADOK och @rfid_number@ i Linticket, skickar man en förfrågan till MiFARE-chipet. 
 Förfrågningen Get Data (se "API":http://www.acs.com.hk/drivers/eng/API_ACR122U_v1.4.pdf) sker genom att skicka @FF CA 00 00 00@
 
 * Sending: @FF CA 00 00 00@
