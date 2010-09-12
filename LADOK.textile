@@ -1,0 +1,9 @@
+Vi har en anslutning till LiUs version av LADOK, som ligger i en Oracle-databas.
+
+Två olika vyer finns.
+
+@STUDENTKOLL@
+
+@SEKTIONSKOLL@
+
+Exempel på fråga: @SELECT NVL(MAX(svar), 'N') FROM sektionskoll WHERE  tradlosnr=108349781@
