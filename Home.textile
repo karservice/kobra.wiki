@@ -19,8 +19,8 @@ h2. Lista
 * Informationen om personen och registrering kommer från Sture eller Ladok
 * Biljetter skall kunna registreras genom att skanna LiU-kortet eller skriva in personnumret.
 ** Vid registrering ska olika rabatter beräknas
-** Ex: 10:- rabatt för alla kårmedlemmar
-** Ex: 20% rabatt för 10% första biljetterna
+** 10:- rabatt för alla kårmedlemmar
+** 20:- rabatt för 10% första biljetterna, om man är Lintek-medlem
 * Registrera deltagande på t.ex. 
 
 h2. Portalen
