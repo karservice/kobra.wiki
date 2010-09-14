@@ -1,6 +1,8 @@
 h1. Tidsplan
 
-* 13 Sep  - Biljettsläpp Draget, beräkning av rabatter för 10% första och kårmedlemskap måste fungera
+* 13 Sep  - -Biljettsläpp Draget, beräkning av rabatter för 10% första och kårmedlemskap måste fungera-
+* 17 Sep - Installation hos HG
+* 18 Sep - Installation hos NH
 
 h1. Kravspecifikation
 
