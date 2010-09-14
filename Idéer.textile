@@ -1,0 +1,3 @@
+h3. Bättre hantering för biljettsläpp
+
+Vid biljettsläpp kommer det ofta personer med ett flertal LiU-kort, och vill ha rabatter för deras kompisar. Istället för att hantera en i taget, vore det smidigt om man kunde blippa alla direkt och sedan markera hur många biljetter de ska ha. Rabatter beräknas på vilka kort som blippats.
