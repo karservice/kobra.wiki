@@ -1,3 +1,5 @@
+h2. Ladok/Oracle
+
 Vi har en anslutning till LiUs version av LADOK, som ligger i en Oracle-databas.
 
 Två olika vyer finns.
@@ -7,3 +9,7 @@ Två olika vyer finns.
 @SEKTIONSKOLL@
 
 Exempel på fråga: @SELECT NVL(MAX(svar), 'N') FROM sektionskoll WHERE  tradlosnr=108349781@
+
+h2. STURE
+
+STURE är kårernas databas över personer som är/var med i någon kår. Information om kårmedlemskap finns här lagrat i en PostgeSQL-databas. STURE är inte bara begränsad till studenter utan även stödmedlemmar, doktorander osv finns lagrade här.
