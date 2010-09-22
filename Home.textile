@@ -18,6 +18,8 @@ h2. Registrering
 ** Vid registrering ska olika rabatter beräknas
 ** 10:- rabatt för alla kårmedlemmar
 ** 20:- rabatt för 10% första biljetterna, om man är Lintek-medlem
+* Vid registrering på kårhus, t.ex fredagkväll på HG sparas varje kortdragning
+* Vid försäljning till kravall, sparas det endast vid manuell registrering
 * Registrera deltagande på t.ex. 
 
 h2. Portalen
