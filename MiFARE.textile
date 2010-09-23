@@ -1,4 +1,7 @@
-LiU-kortet har "Infineon Mifare SLE 66R35-chip":http://www.usmartcards.com/images/pdfs/pdf-134.pdf i sig, vilka fungerar ungefär som standard MIFARE 1K-chip.
+LiU-kortet har olika MIFARE-chip i sig,men alla är 1K-chip.
+
+* V4 - "Infineon Mifare SLE 66R35-chip":http://www.usmartcards.com/images/pdfs/pdf-134.pdf  (ATR: 3B 8F 80 01 80 4F 0C A0 00 00 03 06 03 FF 88 00 00 00 00 1C)
+* V5 - Philips MIFARE Standard (1 Kbytes EEPROM) (ATR: 3B 8F 80 01 80 4F 0C A0 00 00 03 06 03 00 01 00 00 00 00 6A)
 
 h2. Mjukvara
 
