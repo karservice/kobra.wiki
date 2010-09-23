@@ -1,3 +1,11 @@
 h3. Bättre hantering för biljettsläpp
 
 Vid biljettsläpp kommer det ofta personer med ett flertal LiU-kort, och vill ha rabatter för deras kompisar. Istället för att hantera en i taget, vore det smidigt om man kunde blippa alla direkt och sedan markera hur många biljetter de ska ha. Rabatter beräknas på vilka kort som blippats.
+
+h3. Registrera alla köp vid kravallsläpp
+
+För att festerierna ska kunna sälja ett korrekt antal biljetter på flera håll, skulle det underlätta om de övertryckte biljetter och sedan använda Cobra för att hålla koll på hur många de säljer.
+
+h3. Hålla data offline
+
+Att spara RFID-nummer och kårmedlemskap för alla studenter, tar ~3 MiB, detta skulle man kunna lagra offline i webbläsaren. Man skulle sedan kunna lagra varje inträde offline, för att sedan skicka över informationen vid uppkoppling.
