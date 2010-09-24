@@ -24,6 +24,7 @@ h2. Registrering
 * Vid registrering på kårhus, t.ex fredagkväll på HG sparas varje kortdragning
 * Vid försäljning till kravall, sparas det endast vid manuell registrering
 * Registrera deltagande på t.ex. 
+* Vid uthyrning ska kund uppge kontaktuppgifter så att teknisk personal kan kontakta
 
 h2. Portalen
 
