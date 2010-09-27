@@ -1,5 +1,3 @@
-[[Databaser]] [[Idéer]] [[MiFARE]] [[Prylar]]
-
 h1. Kravspecifikation
 
 LiU kortet ska kunna avläsas både via chip och om sådant inte finns via streckkod
