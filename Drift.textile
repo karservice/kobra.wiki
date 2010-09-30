@@ -1,10 +1,16 @@
 Lite tankar kring drift av Cobra.
 
 * Cobra måste köras i en egen, skyddad unix-miljö, där root-access finns. VPS eller dedikerad maskin spelar ingen roll, men bör finnas i LiUs nät.
+** Kan inte använda LEV(vps på levonline, ligger utanför LIU och vi delar inte ut root på denna)
+** Hitta en maskin att köra på inom Kårallen, kanske samköra med SOF? Erbjuda plats i vårt "serverrum"?
 * Domännamn ska skapas, bör ligga under kårservice.se då kårservice kommer förvalta systemet.
+** Peka DNS kan vi absolut göra via karservice.se eller ks.liu.se
 * SSL-certifikat för domän måste köpas in, här kan det vara en fördel att lägga det under liu.se ("ca.liu.se":http://ca.liu.se/) men har inte kollat upp saken.
+** ca.liu.se båda typerna funkar kanske, vi har domän under .liu.se samt att vi är rätt hårt knutna till LiU.
 * Driftansvarig måste alltid finnas, någon som kan utveckla koden om förändringar sker i STURE, Oracle eller LiU-kort.
+** Hur ska man ordna detta? Sammarbete med LinTeks webbgrupp? Finns inte kompetens där idag eller tidigare år, rent generellt sett.
 * Mobila klienter bör genomgås varje månad, för säkerhetsuppdateringar samt uppdatering av Cobra-mjukvara.
+** Ojoj mycket arbete.. Många klienter, mycket dötid. Eventulla resor till uteställem.
 * Då elektroniska biljetter används, måste databasen replikeras till annan fysisk plats
 ** Var? Hur?
 * Krav på upptid måste definieras
