@@ -6,4 +6,5 @@ Lite tankar kring drift av Cobra.
 * Driftansvarig måste alltid finnas, någon som kan utveckla koden om förändringar sker i STURE, Oracle eller LiU-kort.
 * Mobila klienter bör genomgås varje månad, för säkerhetsuppdateringar samt uppdatering av Cobra-mjukvara.
 * Då elektroniska biljetter används, måste databasen replikeras till annan fysisk plats
+** Var? Hur?
 * Krav på upptid måste definieras
