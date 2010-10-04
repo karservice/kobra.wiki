@@ -4,11 +4,13 @@ Lite tankar kring drift av Cobra.
 ** Kan inte använda LEV,vps på levonline, ligger utanför LIU och vi delar inte ut root på denna
 ** Hitta en maskin att köra på inom Kårallen, kanske samköra med SOF? Erbjuda plats i vårt "serverrum"?
 ** Ja, Kårallen eller Lysator är realistiska alternativ.
+** Virtuell server hos Lysator, kolla upp lite mer information kring dessa.
 * Domännamn ska skapas, bör ligga under kårservice.se då kårservice kommer förvalta systemet.
 ** Peka DNS kan vi absolut göra via karservice.se eller ks.liu.se
 ** cobra.ks.liu.se? Enklare att få SSL-certifikat under liu.se.
 * SSL-certifikat för domän måste köpas in, här kan det vara en fördel att lägga det under liu.se ("ca.liu.se":http://ca.liu.se/) men har inte kollat upp saken.
 ** ca.liu.se båda typerna funkar kanske, vi har domän under .liu.se samt att vi är rätt hårt knutna till LiU.
+** SwUKI-certifikat
 * Driftansvarig måste alltid finnas, någon som kan utveckla koden om förändringar sker i STURE, Oracle eller LiU-kort.
 ** Hur ska man ordna detta? Sammarbete med LinTeks webbgrupp? Finns inte kompetens där idag eller tidigare år, rent generellt sett.
 ** Lägga det på kårservice IT-personal? Kompetens är mer troligt där än hos LinTek. 
