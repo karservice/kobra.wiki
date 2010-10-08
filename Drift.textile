@@ -1,5 +1,16 @@
 Lite tankar kring drift av Cobra.
 
+h2. Certifikat
+
+SwUPKI-certifikat ca.liu.se utfärdare åter 12 oktober
+
+h2. Server-maskin
+
+Tillfrågar Lysator om VPS
+Alternativt tunnla ut genom fw.ks.liu.se till annan VPS som köps in för ändamålet.
+
+h2. Ursprungs diskussion
+
 * Cobra måste köras i en egen, skyddad unix-miljö, där root-access finns. VPS eller dedikerad maskin spelar ingen roll, men bör finnas i LiUs nät.
 ** Kan inte använda LEV,vps på levonline, ligger utanför LIU och vi delar inte ut root på denna
 ** Hitta en maskin att köra på inom Kårallen, kanske samköra med SOF? Erbjuda plats i vårt "serverrum"?
