@@ -1,12 +1,14 @@
 Lite tankar kring drift av Cobra.
 
 h2. Certifikat
-
-SwUPKI-certifikat ca.liu.se utfärdare åter 12 oktober
+http://ca.liu.se/beg/tcs.html förhandling pågår 2010-10-18
 
 h2. Server-maskin
 
-Tillfrågar Lysator om VPS
+Köpa hårdvara eller hitta annan lösning.
+
+Lysator vill inte ha ansvar. Kanske kan ha en maskin stå där, men inte VPS eller drift-underhåll på deras medlemar.
+
 Alternativt tunnla ut genom fw.ks.liu.se till annan VPS som köps in för ändamålet.
 
 h2. Ursprungs diskussion
