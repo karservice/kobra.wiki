@@ -1,0 +1,19 @@
+h1. Klientdatorer
+
+h2. Setup
+
+h3. Pyton
+
+Byta sökväg i Liu-kort.desktop
+apt-get install python-xlib
+apt-get install python-pyscard
+apt-get install pcscd
+Skapa en autostartare, System-Inställningar-Uppstart/Autostart Välj Liu-kort.desktop filen.
+Lägg till bokmärke till events
+
+h2. Gamla
+
+h2. Nya
+
+Antal 2
+ASUS EEE 1001PX Ubuntu 10.4 LTS DESKTOP
