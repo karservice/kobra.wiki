@@ -4,6 +4,13 @@ h2. Setup
 
 h3. Pyton
 
+h4.Kravspec
+
+* den ska visa att den läser in genom att blippa upp någon ruta. För att man ska se att den läser kortet tydligare.
+Har man inte focus på inmatningsfältet ser man inte att läsaren fungerar.
+
+h4. Installera 
+
 Byta sökväg i Liu-kort.desktop
 apt-get install python-xlib
 apt-get install python-pyscard
