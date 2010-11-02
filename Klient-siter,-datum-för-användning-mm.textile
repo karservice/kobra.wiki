@@ -2,5 +2,5 @@ h1. Siter som slår mot Kobra
 
 h2. Klimatveckan
 
-Slår mot http://staging.linticket.sof2009.se:3000/ slut v47 datum 22-25 Nov
+Slår mot http://staging.linticket.sof2009.se:3000/ *slut v47 datum 22-25 Nov*
 
