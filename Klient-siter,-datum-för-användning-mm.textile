@@ -2,8 +2,14 @@ h1. Siter som slår mot Kobra
 
 h2. Klimatveckan
 
+Kontrollerar LinTek-medlemskap genom att skicka in LiU-ID. Kontaktperson: Joel Forsberg <joel.forsberg@home.se>
+
 Slår mot http://staging.linticket.sof2009.se:3000/ *slut v47 datum 22-25 Nov*
 
 h2. LARM
 
 h2. SOF
+
+h2. Baljan
+
+Vill kontrollera kårmedlemskap för att ge extra kaffe till kaffekortet. Ingen kontaktperson än.
