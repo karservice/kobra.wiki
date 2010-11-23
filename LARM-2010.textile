@@ -1,0 +1,19 @@
+h1. Användning
+
+* kolla kårmedlemskap i Lintek
+* event anmälan 
+....* via webben
+....* via fysisk infodisk  
+
+h1. Problem
+
+Skickat till larm kommite den 2010-11-23
+
+* netlogon finns det i alla salar som kobra ska användas för?
+* netlogon loggar ut ofta, måste ha en värd som kan hantera dessa
+
+h2. Lösningar
+
+* läsa in event-deltagare i från fil på alla kobra-klienter och arbeta offline FINNS EJ IDAG
+* dra tp-kablar
+
