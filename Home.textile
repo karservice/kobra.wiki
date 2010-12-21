@@ -1,6 +1,6 @@
 h1. Aktuellt
 
-Driftstatus: http://www.pingdom.com/reports/8l9pvqg2o3af/
+[[Driftstatus|http://www.pingdom.com/reports/8l9pvqg2o3af/]]
 
 h1. Kravspecifikation
 
