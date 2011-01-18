@@ -1,7 +1,7 @@
 h1. Klientdatorer
 
 h2. Setup
-
+Hämta klientmjukvaran och lägg den i /usr/local/bin/
 h3. Pyton
 
 h4. Kravspec
