@@ -11,7 +11,6 @@ Har man inte focus på inmatningsfältet ser man inte att läsaren fungerar.
 
 h4. Installera 
 
-Byta sökväg i Liu-kort.desktop
 apt-get install python-xlib python-pyscard pcscd openvpn openssh-server
 
 Skapa en autostartare, System-Inställningar-Uppstart/Autostart Välj main.py filen.
