@@ -1,5 +1,7 @@
 h1. Klientdatorer
 
+Kobra 1 Trappan Nrkp , python-klient
+
 h2. Setup
 Hämta klientmjukvaran och lägg den i /usr/local/bin/
 h3. Pyton
