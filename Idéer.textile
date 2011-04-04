@@ -9,3 +9,22 @@ För att festerierna ska kunna sälja ett korrekt antal biljetter på flera hål
 h3. Hålla data offline
 
 Att spara RFID-nummer och kårmedlemskap för alla studenter, tar ~3 MiB, detta skulle man kunna lagra offline i webbläsaren. Man skulle sedan kunna lagra varje inträde offline, för att sedan skicka över informationen vid uppkoppling.
+
+***
+
+h2. Tankar från Bi6
+
+Kontaktperson: Pontus Tunon <pattu284@student.liu.se>
+
+* Vill hellre att det fungerar som ett biljettsystem, inte ett rabattregistreringssystem
+* Inga kompletterande system för att räkna antal sålda biljetter ska behövas (KOBRA ska hantera icke-kår-biljetter också)
+* Summerar biljetter per person vid köp
+* Räknar ihop en kostnad för varje person, vid köp av flera artiklar
+* Säljinformation ska kunna följas upp per dag
+* Listor ska kunna laddas ner efter försäljning (en lista med alla sålda artiklar, inte bara numerisk statistik)
+* Vanliga biljetter ska kunna säljas
+* Sittningar och motsvarande ska kunna säljas. Möjlighet att spara Namn, Alkohovval och övriga kommentarer måste kunna sparas
+* Även dessa listor ska gå att ladda ner
+* Möjligheter att avanmäla biljetter
+* Antal biljetter kvar ska synas, så man vet hur släppet går
+* Kravall/förköp ska ligga under samma, omställningsknapp? Datum/tidsbaserat?
