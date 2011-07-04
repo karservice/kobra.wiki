@@ -13,3 +13,7 @@ Exempel på fråga: @SELECT NVL(MAX(svar), 'N') FROM sektionskoll WHERE  tradlos
 h2. STURE
 
 STURE är kårernas databas över personer som är/var med i någon kår. Information om kårmedlemskap finns här lagrat i en PostgeSQL-databas. STURE är inte bara begränsad till studenter utan även stödmedlemmar, doktorander osv finns lagrade här.
+
+För att komma åt STURE används stunnel.
+
+Vid problem med STURE mailas: drift-sture@unit.liu.se
