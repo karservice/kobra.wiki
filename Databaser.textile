@@ -10,6 +10,16 @@ Två olika vyer finns.
 
 Exempel på fråga: @SELECT NVL(MAX(svar), 'N') FROM sektionskoll WHERE  tradlosnr=108349781@
 
+För att installera KOBRA under Ubuntu med Oracle-xe-stöd, görs följande innan `bundle install``
+
+bc. export PATH=$PATH:/usr/lib/oracle/xe/app/oracle/product/10.2.0/server/bin
+ORACLE_HOME=/usr/lib/oracle/xe/app/oracle/product/10.2.0/server
+export ORACLE_HOME
+export ORACLE_SID=XE
+LD_LIBRARY_PATH=/usr/lib/oracle/xe/app/oracle/product/10.2.0/server/lib
+export LD_LIBRARY_PATH
+
+
 h2. STURE
 
 STURE är kårernas databas över personer som är/var med i någon kår. Information om kårmedlemskap finns här lagrat i en PostgeSQL-databas. STURE är inte bara begränsad till studenter utan även stödmedlemmar, doktorander osv finns lagrade här.
