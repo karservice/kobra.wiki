@@ -7,4 +7,4 @@ Krav:
 Kan vara bra att ha:
 
 * TP-splitters till kårhusen
-* Streckkodsläsare som kan läsa PDF417 (körkort) och Codabar (LiU-kort)
+* Streckkodsläsare
