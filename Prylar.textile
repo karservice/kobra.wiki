@@ -1,10 +1,21 @@
-Krav:
+h2. Finns
 
-* Server
-* Klientdatorer (Fit-PC, EEE-PC?)
-* MIFARE-läsare, hur många behövs?
+h3. Datorer
 
-Kan vara bra att ha:
+h3. MiFARE-läsare
+
+h3. Streckkodsläsare
+
+Det finns 2 st Datalogic Touch65-PRO.
+Konfigureras med Alladin, finns på http://www.scanning.datalogic.com/sitefiles/touch.aspx
+Läsaren bör ställas i USB-COM-läge för att konfigureras enkelt, görs genom att blippa en streckkod i manualen: https://easeofaccess.scanning.datalogic.com/public/marketlit/Send.aspx?file=820001263eng
+
+Just nu är de konfigurerade att läsa Codabar (LiU-kort), efter koden simulerar läsaren ett "enter".
+2/5 interleved utan checksumma eller kontroller (körkort). Streckkoden på körkort är egentligen (ÅÅMMDDXXXX), men läsaren är programmerad att formaterad et som (ÅÅMMDD-XXXX), i och med bindestrecket är det viktigt att tangentbordsinställningen på datorn är svensk, då läsarna simulerar tangentbord.
+
+Dessa fungerar i OS X, Windows och Linux utan extra drivrutiner. Är väldigt användbara.
+
+
+h2. Kan vara bra att ha:
 
 * TP-splitters till kårhusen
-* Streckkodsläsare
