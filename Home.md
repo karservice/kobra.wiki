@@ -1,1 +1,1 @@
-# Kobra
+* [Administratörsguide](https://github.com/karservice/kobra/wiki/Administratörsguide)
